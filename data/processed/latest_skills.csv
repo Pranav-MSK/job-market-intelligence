@@ -1,24 +1,15 @@
 skill,total_jobs
-Java,9
-Angular,8
-.NET,7
-C,5
-C#,5
-MongoDB,4
-Machine Learning,3
-TypeScript,3
-Go,2
-Python,2
-JavaScript,2
-AWS,2
-Kubernetes,2
+Go,3
+Spring Boot,3
+Java,3
+Python,3
+SQL,3
 Azure,2
-SQL,1
 React,1
-ASP.NET,1
-GCP,1
-Kotlin,1
-PostgreSQL,1
+AWS,1
+Oracle,1
+Angular,1
 Docker,1
-Spring Boot,1
 CI/CD,1
+Kubernetes,1
+Git,1
