@@ -1,15 +1,16 @@
 skill,total_jobs
-Go,3
-Spring Boot,3
-Java,3
+Azure,3
 Python,3
-SQL,3
-Azure,2
-React,1
-AWS,1
-Oracle,1
-Angular,1
-Docker,1
-CI/CD,1
-Kubernetes,1
+C,3
+C++,2
+JavaScript,2
+Angular,2
+TypeScript,1
+Spring Boot,1
 Git,1
+Java,1
+SQL,1
+Go,1
+.NET,1
+Linux,1
+C#,1
